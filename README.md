@@ -14,7 +14,7 @@ This end-to-end data analytics project tracks the sales pipeline, lead conversio
 * **Pipeline & Trend Analysis:** Tracks lead progression across stages (*New Lead, Contacted, Demo Scheduled, Closed Lost, Closed Won*) alongside month-over-month revenue performance.
 
 ## Dashboard Preview
-![EdTech CRM Executive Overview](Dashboard_Image.png)
+Dashboard Image.jpeg
 
 ## Files Included
 * `SQL_Queries.sql` — Backend queries for data type conversion, pipeline categorization, and metric validation.
